@@ -19,7 +19,7 @@ chapter: false
 
 - **Major:** Information Technology
 
-- **Class:** AWS082025
+- **Class:** FCAJ-UMT-Season-1
 
 - **Internship Company:** Amazon Web Services Viet Nam Company Limited
 

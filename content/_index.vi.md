@@ -17,7 +17,7 @@ chapter: false
 
 - **Ngành:** Công nghệ thông tin
 
-- **Lớp:** AWS082025
+- **Lớp:** FCAJ-UMT-Season-1
 
 - **Công ty thực tập:** Công ty TNHH Amazon Web Services Viet Nam
 
