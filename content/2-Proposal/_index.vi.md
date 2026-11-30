@@ -51,6 +51,22 @@ Frontend React 19/TypeScript/Vite/CSS; backend Node.js 22 ESM. Local dùng SQLit
 
 ### 6. Budget Estimation
 
+#### Dự toán chi phí MVP trên AWS Pricing Calculator (30/11/2026)
+
+| Dịch vụ AWS | Cấu hình chính | Chi phí ước tính / tháng (USD) |
+|---|---|---:|
+| AWS Lambda (API + Review Worker) | Node.js 22, 512 MB, x86_64 | 0.21 |
+| Amazon DynamoDB | On-Demand, bảng chính + 2 GSI + Streams | 0.42 |
+| Amazon S3 | Standard, 2 bucket private (CV/logo & artifact) | 0.08 |
+| Amazon CloudWatch | Standard Logs, Metrics & 3 Alarms | 0.77 |
+| Amazon SQS | Failure destination queue | 0.00 |
+| Data Transfer | Singapore (`ap-southeast-1`) → Internet (5 GB) | 0.60 |
+| **Tổng dự toán (On-Demand, chưa trừ Free Tier)** | **Upfront: 0.00 USD · 12 tháng: 24.96 USD** | **2.08** |
+
+- Liên kết dự toán công khai: [AWS Pricing Calculator — JD Match CV (Singapore MVP)](https://calculator.aws/#/estimate?id=29d1ac87c73803a97c602642ba601f9f97988ba8) *(chi tiết giả định và file CSV/JSON xuất trực tiếp xem tại mục 5.5)*.
+
+#### Chi phí ghi nhận thực tế trên AWS Cost Explorer
+
 Đối chiếu trực tiếp AWS Cost Explorer ngày **30/11/2026**. Truy vấn từ 29/11 đến trước 01/12/2026 theo UTC, lọc region **ap-southeast-1**; dữ liệu trả về hiện có ngày **29/11/2026**, tương ứng từ 07:00 ngày 29/11 đến 07:00 ngày 30/11 theo giờ Việt Nam. AWS vẫn đánh dấu **Estimated**; số liệu ngày 30/11 chưa xuất hiện trong lần truy vấn này.
 
 | Dịch vụ | Loại sử dụng AWS ghi nhận tại Singapore | Unblended cost (USD) |

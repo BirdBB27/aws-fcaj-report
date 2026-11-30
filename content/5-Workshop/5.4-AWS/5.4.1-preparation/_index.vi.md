@@ -24,7 +24,14 @@ sam --version
 
 Node.js cần từ 22.13 trở lên. Nếu thiếu AWS CLI v2 hoặc SAM CLI, cài từ trang chính thức bên dưới. Trên máy dự án có thể nạp PATH bằng `. .\scripts\aws-env.ps1`; công cụ lưu trong Temp có thể đã bị dọn.
 
-> **Ảnh 5.4.1-A — bổ sung sau:** Terminal hiển thị commit và phiên bản Node.js, AWS CLI, SAM CLI. Không chụp thông tin đăng nhập.
+**Kết quả kiểm tra phiên bản thực tế (30/11/2026 trên AWS CloudShell):**
+```text
+commit:  2390f6897a3f830c53497370ea0a9df41a280e0e
+git:     2.50.1
+node:    v22.14.0 (npm 10.9.2)
+aws-cli: 2.41.0
+sam-cli: 1.166.2
+```
 
 ### 2. Đăng nhập bằng phiên tạm thời
 
@@ -53,7 +60,13 @@ aws sts get-caller-identity --profile jdmatch-deploy --region ap-southeast-1
 
 Đối chiếu account và danh tính trong terminal riêng. Trên Console chọn **Asia Pacific (Singapore)**, mở **CloudFormation → Stacks** để phân biệt stack đang có với lab mới. Bản hướng dẫn dùng lab `jd-match-cv-workshop`; không thay tên này bằng stack đang phục vụ người dùng nếu chưa rà kế hoạch cập nhật.
 
-> **Ảnh 5.4.1-B — bổ sung sau:** Region Singapore và danh sách stack liên quan. Che account ID, ARN danh tính và email đăng nhập AWS.
+**Ảnh 5.4.1-B — hai stack hiện có tại Singapore, chụp 30/11/2026.**
+
+1. Mở **CloudFormation**, chọn region **Asia Pacific (Singapore)**.
+2. Chọn **Stacks**, giữ bộ lọc **Active**. Lần thu có `jd-match-cv-demo` và `jd-match-cv-artifacts`.
+3. Đối chiếu tên trước khi mở stack; đây là môi trường đã có, không phải lần tạo lab mới.
+
+![Danh sách stack hiện có / Existing stacks](../../../../images/jd-match-cv/e2e-2026-11-30/50-stack-list.jpg)
 
 **Kết quả cần kiểm tra:** đúng revision, đủ công cụ, phiên hợp lệ, quyền triển khai đã cấp và phạm vi/ngân sách lab được xác nhận. Chưa tạo tài nguyên ở bước này.
 

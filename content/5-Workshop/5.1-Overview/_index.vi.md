@@ -37,6 +37,18 @@ JD Match CV là hệ thống tuyển dụng cho ứng viên và HR theo công ty
 
 Lambda giảm nhu cầu duy trì application server; DynamoDB lưu dữ liệu nghiệp vụ và phát event; S3 tách bytes CV khỏi metadata. IAM role runtime tách khỏi role web. CloudWatch/SQS phục vụ chẩn đoán/khôi phục; SAM/CloudFormation giúp review thay đổi. Budget account 5 USD chỉ cảnh báo. Không có CloudFront, API Gateway, VPC hoặc NAT Gateway đã triển khai.
 
+- **Website Live Demo (AWS Production):** [JD Match CV — Lambda Function URL](https://rzknkxhn4fzh7jyinbmeckhtba0mwxmp.lambda-url.ap-southeast-1.on.aws/)
+
+### Đối chiếu 5 trụ cột AWS Well-Architected Framework
+
+| Trụ cột | Áp dụng thực tế trong kiến trúc JD Match CV |
+|---|---|
+| **Operational Excellence** | Toàn bộ hạ tầng quản lý qua AWS SAM/CloudFormation (`infra/template.yaml`, `infra/artifacts.yaml`), triển khai bằng Change Set có rà soát; tập trung log tại 2 CloudWatch Log Groups và 3 Alarms (`Errors`, `Backlog`, `DeadLetters`). |
+| **Security** | Tách riêng 2 IAM Execution Roles theo nguyên tắc Least Privilege (`ApiExecutionRole`, `ReviewWorkerRole`), giới hạn prefix `cv/*`, `logos/*`; S3 bật Block Public Access, SSE-S3 (`AES256`), BucketOwnerEnforced và policy bắt buộc TLS; xác thực/phân quyền theo công ty ở backend. |
+| **Reliability** | Xử lý đơn PDF bất đồng bộ qua DynamoDB Streams với `MaximumRetryAttempts=3`, `ReportBatchItemFailures`, cập nhật trạng thái có điều kiện (CAS) chống ghi đè, và chuyển metadata lỗi về SQS Failure Queue (retention 14 ngày). |
+| **Performance Efficiency** | Phục vụ SPA nén sẵn Brotli/Gzip và REST API cùng origin qua Lambda Function URL (Node.js 22, 512 MB), giảm độ trễ và loại bỏ lớp proxy trung gian; truy vấn DynamoDB bằng 2 GSI (`scope`, `secondary`) thay vì Scan. |
+| **Cost Optimization** | Dùng hoàn toàn Serverless trả theo lượt chạy (Lambda + DynamoDB On-Demand), không phát sinh phí cố định cho EC2/NAT Gateway/API Gateway; CloudWatch Logs giữ 7 ngày, Artifact Bucket tự xóa sau 30 ngày, dự toán MVP chỉ **2.08 USD/tháng** kèm Budget cảnh báo 5 USD/tháng. |
+
 ### Tiêu chí nghiệm thu có thể kiểm tra
 
 Khách bị chặn API riêng tư; HR khác công ty bị chặn; đơn giữ đúng phiên bản CV và snapshot JD; trạng thái chỉ tiến tới. Tệp không hợp lệ trả lỗi có kiểm soát hoặc cần xem thủ công. Bằng chứng local và cloud phải tách riêng.

@@ -24,7 +24,7 @@ Hệ thống dùng **AWS SAM / CloudFormation** để tạo tài nguyên từ `i
 | 5.4.6 | [Khởi tạo lab và mở website]({{< relref "5-Workshop/5.4-AWS/5.4.6-application" >}}) | Tài khoản lab, Function URL, web và API cùng origin |
 | 5.4.7 | [Kiểm tra worker bất đồng bộ]({{< relref "5-Workshop/5.4-AWS/5.4.7-worker" >}}) | Mapping, retry, failure queue và trạng thái review |
 | 5.4.8 | [Kiểm thử end-to-end]({{< relref "5-Workshop/5.4-AWS/5.4.8-end-to-end" >}}) | Một CV giả được đối chiếu xuyên suốt ứng dụng và AWS |
-| 5.4.9 | [Giám sát và xử lý sự cố]({{< relref "5-Workshop/5.4-AWS/5.4.9-operations" >}}) | Logs, alarm, giới hạn, rollback và dọn lab |
+| 5.4.9 | [Giám sát và xử lý sự cố]({{< relref "5-Workshop/5.4-AWS/5.4.9-operations" >}}) | Logs, alarm, giới hạn, rollback và tham chiếu kế hoạch retirement production |
 
 ### Phạm vi và cấu hình
 
@@ -44,9 +44,9 @@ CloudFront, API Gateway, VPC, NAT Gateway, Cognito và NLP không thuộc phiên
 
 ### Cách đọc minh chứng
 
-Các khung **“Ảnh … — bổ sung sau”** dành cho ảnh chụp thật của lần triển khai. Chưa có ảnh không có nghĩa bước đó đã được nghiệm thu. Chụp kèm region, tên tài nguyên đã che phần nhạy cảm, thời gian và kết quả liên quan; dùng dữ liệu giả. Không đưa mật khẩu, access key, token, cookie hoặc CV cá nhân vào báo cáo.
+Ảnh chụp production ngày **30/11/2026** minh họa trạng thái đã quan sát; các kết quả kiểm tra phiên bản công cụ và đóng gói thực tế đã được ghi nhận tại mục 5.4.1–5.4.2. Ảnh hẹp/dọc được giữ đúng tỷ lệ; khung turquoise chỉ có ở một số ảnh có vùng cần nhấn mạnh rõ. Chụp lần mới ở viewport desktop, giữ ngữ cảnh, che dữ liệu nhạy cảm và dùng dữ liệu giả. Không đưa mật khẩu, access key, token, cookie hoặc CV cá nhân vào báo cáo.
 
-Bản ghi ngày **30/11/2026** xác nhận stack hiện có `UPDATE_COMPLETE`, hai gói Lambda khớp hash và 16 kiểm tra công khai/quyền khách đạt. Luồng đăng nhập, nộp CV và worker trên AWS **chưa có minh chứng end-to-end** trong bản ghi đó. Mục 5.4.8 là quy trình thu thập phần minh chứng còn thiếu, không phải tuyên bố đã chạy thành công.
+Bản ghi W62 ngày **30/11/2026** xác nhận stack `UPDATE_COMPLETE`, hai gói Lambda khớp hash và 16 kiểm tra công khai/quyền khách đạt. Lần thu ảnh tiếp theo đã ghi nhận PDF giả qua S3, DynamoDB, review worker và cập nhật HR; ca thứ hai xác nhận ứng viên nhìn thấy trạng thái mới cùng một thông báo trong ứng dụng. **Nghiệm thu E2E vẫn PARTIAL:** HR tải CV gốc bị lỗi yêu cầu đăng nhập. Chưa xác minh truy cập chéo công ty, email/SNS, thử tải, recovery hoặc code hash đang chạy so với gói mới.
 
 ### Tài liệu tham khảo
 

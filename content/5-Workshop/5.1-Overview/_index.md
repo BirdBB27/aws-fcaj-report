@@ -37,6 +37,18 @@ JD Match CV is a recruitment workflow for candidates and company-scoped HR. The 
 
 Lambda removes a continuously running application server; DynamoDB stores scoped business records and emits events; S3 separates private document bytes from metadata. IAM roles grant runtime resource access separately from web roles. CloudWatch/SQS aid diagnosis and recovery; SAM/CloudFormation makes changes reviewable. The USD 5 account budget only alerts. No CloudFront, API Gateway, VPC, or NAT Gateway is deployed.
 
+- **Live Demo Website (AWS Production):** [JD Match CV — Lambda Function URL](https://rzknkxhn4fzh7jyinbmeckhtba0mwxmp.lambda-url.ap-southeast-1.on.aws/)
+
+### AWS Well-Architected Framework Alignment
+
+| Pillar | Applied Design in JD Match CV |
+|---|---|
+| **Operational Excellence** | Infrastructure managed as code via AWS SAM/CloudFormation (`infra/template.yaml`, `infra/artifacts.yaml`) with reviewable Change Sets; centralized observability across 2 CloudWatch Log Groups and 3 Alarms (`Errors`, `Backlog`, `DeadLetters`). |
+| **Security** | Separate Least-Privilege IAM roles (`ApiExecutionRole`, `ReviewWorkerRole`) scoped to `cv/*` and `logos/*`; S3 Block Public Access, SSE-S3 (`AES256`), BucketOwnerEnforced, and TLS-only bucket policies; backend session & company-scope enforcement. |
+| **Reliability** | Asynchronous PDF review via DynamoDB Streams with `MaximumRetryAttempts=3`, `ReportBatchItemFailures`, conditional compare-and-set (CAS) updates, and SQS Failure Queue (14-day retention) for exhausted retries. |
+| **Performance Efficiency** | Same-origin Lambda Function URL (Node.js 22, 512 MB) serving pre-compressed Brotli/Gzip static assets and REST API without extra proxy hops; targeted DynamoDB queries via 2 GSIs (`scope`, `secondary`) instead of full table scans. |
+| **Cost Optimization** | Pay-per-use Serverless architecture (Lambda + DynamoDB On-Demand) avoiding idle EC2/NAT Gateway/API Gateway costs; 7-day log retention, 30-day artifact lifecycle expiration, estimated MVP cost of **2.08 USD/month** with a 5 USD/month AWS Budget alert. |
+
 ### Measurable acceptance criteria
 
 Guest private endpoints are denied; cross-company HR reads are denied; a CV remains associated with its chosen version and JD snapshot; statuses move forward only. Invalid files produce controlled errors/manual review. Local checks and cloud checks must retain separate evidence.

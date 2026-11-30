@@ -6,25 +6,36 @@ chapter: false
 pre: " <b> 5.6. </b> "
 ---
 
-### Cleanup boundary
+#### Clean up resources
 
-Use these steps when the workshop environment is no longer needed. Verify the account, region, stack and buckets, and back up required data before deletion. Keep shared resources and any live website intact.
+Congratulations on completing the **JD Match CV** workshop on AWS!  
+In this workshop, you deployed a complete Serverless recruitment platform using **AWS Lambda + Function URL**, **Amazon DynamoDB (+ 2 GSIs & Streams)**, **private Amazon S3 buckets**, **Review Worker Lambda**, **Amazon SQS Failure Queue**, and **Amazon CloudWatch Logs & 3 Alarms** via **AWS SAM / CloudFormation**.
 
-1. Save sanitized evidence, metrics and the exact lab resource manifest. Export data that must be retained and review DeletionPolicy; code rollback does not restore database/CV data.
-2. Stop lab traffic/producers and disable the approved event source mapping before cleanup. Inspect failed processing records; do not purge a shared queue or assume metadata can replay expired stream payloads.
-3. Review only the dedicated lab’s S3 objects, versions/delete markers and multipart uploads where applicable. Back up or obtain explicit authorization before removing CVs; never use a broad account-wide bucket-empty command.
-4. Delete only the approved lab application stack through CloudFormation. Monitor DELETE_COMPLETE/DELETE_FAILED. Non-empty buckets or retained resources can prevent complete cleanup; inspect each remaining resource.
-5. The artifact stack/bucket has a separate lifecycle and Retain policy. Deleting its stack may leave the bucket. Remove only reviewed lab artifacts/bucket after authorization. A lifecycle does not instantly remove all objects.
-6. Review remaining DynamoDB tables/indexes/backups, S3 objects/buckets, CloudWatch log groups/alarms, SQS queues, IAM roles and budget alerts. Keep shared resources; mark them as retained rather than claiming a zero bill.
-7. Check Billing/Cost Explorer after its data updates. Turning off the laptop stops local processes, not AWS traffic or stored-data/alarm charges.
+To avoid unwanted charges after finishing your lab testing, remove all lab resources in the following order:
 
-### Resources that may keep accruing charges
+#### Clean up steps
 
-S3 CV/logo/artifact storage and requests; DynamoDB table/index/backups where present; CloudWatch retained logs and three alarms; invocations/queue operations/transfer from remaining producers or public traffic. The USD 5 budget is an alert, not a cap. No CloudFront/VPC/NAT resource is assumed to exist in this deployment.
+1. **Empty the S3 CV Bucket (`CvBucket`) before deleting the application stack:**
+   - Open the **Amazon S3 → Buckets** console and select the lab CV bucket (`jd-match-cv-workshop-cvbucket-*`).
+   - Click **Empty** and type `permanently delete` to remove all synthetic CV objects *(or run `aws s3 rm s3://<CvBucketName> --recursive`)*. This prevents a `BucketNotEmpty` error during CloudFormation stack deletion.
 
-### References
+2. **Delete the two CloudFormation stacks in dependency order:**
+   - Open the **AWS CloudFormation → Stacks** console.
+   - Select the application stack **`jd-match-cv-workshop`**, click **Delete**, and wait until it reaches **`DELETE_COMPLETE`** *(CloudFormation automatically removes both Lambda functions, the Function URL, DynamoDB table, `CvBucket`, Event Source Mapping, SQS Failure Queue, IAM roles, and 3 CloudWatch Alarms)*.
+   - Next, select the artifact stack **`jd-match-cv-workshop-artifacts`**, click **Delete**, and wait until it reaches **`DELETE_COMPLETE`**.
 
-- [CloudFormation stack deletion](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-console-delete-stack.html)
-- [S3 empty-bucket considerations](https://docs.aws.amazon.com/AmazonS3/latest/userguide/empty-bucket.html)
-- [DeletionPolicy](https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-attribute-deletionpolicy.html)
-- [Project cleanup guide](https://github.com/HauTrungThanh/JD-Match-Cv/blob/2390f6897a3f830c53497370ea0a9df41a280e0e/docs/DEPLOY-AWS.md)
+![CloudFormation showing both lab stacks at DELETE_COMPLETE](../../images/jd-match-cv/cleanup/01-cloudformation-deleted.png)
+
+3. **Empty and delete the retained S3 Artifact Bucket (`DeletionPolicy: Retain`):**
+   - Because `ArtifactBucket` in `infra/artifacts.yaml` sets `DeletionPolicy: Retain`, the bucket remains after stack deletion.
+   - Open **Amazon S3 → Buckets**, select `jd-match-cv-workshop-artifacts-artifactbucket-*`, click **Empty** to clear the deployment artifacts, then click **Delete** and confirm deletion.
+   - Verify no workshop buckets remain in S3.
+
+![Amazon S3 showing 0 buckets remaining after emptying and deleting CvBucket and ArtifactBucket](../../images/jd-match-cv/cleanup/02-s3-buckets-empty.png)
+
+4. **Final verification across AWS Console:**
+   - Open **AWS Lambda → Functions** (as well as **DynamoDB → Tables**, **SQS → Queues**, and **CloudWatch → Alarms**) to confirm `jd-match-cv-workshop-api`, `jd-match-cv-workshop-review`, the `jd-match-cv-workshop` table, and all related resources have been completely removed.
+
+![AWS Lambda confirming jd-match-cv-workshop-api and jd-match-cv-workshop-review are deleted](../../images/jd-match-cv/cleanup/03-lambda-functions-clean.png)
+
+*(Note: All deletion steps and screenshots above were verified on the isolated `jd-match-cv-workshop` lab environment while keeping the team's live demo environment intact for review.)*

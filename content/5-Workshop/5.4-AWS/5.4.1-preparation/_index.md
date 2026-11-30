@@ -24,7 +24,14 @@ sam --version
 
 Use Node.js 22.13 or newer. Install missing CLI tools from official sources. On the project machine, `. .\scripts\aws-env.ps1` loads configured tool paths; tools in Temp might have been removed.
 
-> **Image 5.4.1-A — to be added:** Commit and Node.js/AWS CLI/SAM CLI versions, without authentication information.
+**Verified tool versions (30/11/2026 on AWS CloudShell):**
+```text
+commit:  2390f6897a3f830c53497370ea0a9df41a280e0e
+git:     2.50.1
+node:    v22.14.0 (npm 10.9.2)
+aws-cli: 2.41.0
+sam-cli: 1.166.2
+```
 
 ### 2. Authenticate with temporary credentials
 
@@ -53,7 +60,13 @@ aws sts get-caller-identity --profile jdmatch-deploy --region ap-southeast-1
 
 Check account and identity privately. In the Console select **Asia Pacific (Singapore) → CloudFormation → Stacks**. Distinguish existing resources from the new `jd-match-cv-workshop` lab. Do not substitute a live stack without reviewing an update plan.
 
-> **Image 5.4.1-B — to be added:** Singapore region and relevant stacks, with account ID, identity ARN, and sign-in email redacted.
+**Image 5.4.1-B — existing Singapore stacks, captured 30 November 2026.**
+
+1. Open **CloudFormation** in **Asia Pacific (Singapore)**.
+2. Open **Stacks** with the **Active** filter. This run lists `jd-match-cv-demo` and `jd-match-cv-artifacts`.
+3. Verify names before opening a stack. This is an existing environment, not a fresh lab deployment.
+
+![Danh sách stack hiện có / Existing stacks](../../../images/jd-match-cv/e2e-2026-11-30/50-stack-list.jpg)
 
 **Acceptance:** correct revision, working tools, valid session, approved deployment permissions, lab scope, and budget. No resources are created in this step.
 

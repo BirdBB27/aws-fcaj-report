@@ -51,6 +51,22 @@ React 19/TypeScript/Vite/CSS frontend; Node.js 22 ESM backend. Local storage is 
 
 ### 6. Budget Estimation
 
+#### MVP Cost Estimate via AWS Pricing Calculator (30/11/2026)
+
+| AWS Service | Key Configuration | Estimated Monthly Cost (USD) |
+|---|---|---:|
+| AWS Lambda (API + Review Worker) | Node.js 22, 512 MB, x86_64 | 0.21 |
+| Amazon DynamoDB | On-Demand, main table + 2 GSIs + Streams | 0.42 |
+| Amazon S3 | Standard, 2 private buckets (CV/logo & artifacts) | 0.08 |
+| Amazon CloudWatch | Standard Logs, Metrics & 3 Alarms | 0.77 |
+| Amazon SQS | Stream mapping failure destination queue | 0.00 |
+| Data Transfer | Singapore (`ap-southeast-1`) → Internet (5 GB) | 0.60 |
+| **Total Estimate (On-Demand, before Free Tier)** | **Upfront: 0.00 USD · 12-Month: 24.96 USD** | **2.08** |
+
+- Public share link: [AWS Pricing Calculator — JD Match CV (Singapore MVP)](https://calculator.aws/#/estimate?id=29d1ac87c73803a97c602642ba601f9f97988ba8) *(full planning assumptions and exported CSV/JSON files are detailed in Section 5.5)*.
+
+#### AWS-Recorded Usage in Cost Explorer
+
 AWS Cost Explorer was queried directly on **30 November 2026** for **29 November–1 December 2026 (exclusive), UTC**, filtered to **ap-southeast-1**. The response currently contains usage for **29 November 2026**, corresponding to 07:00 on 29 November–07:00 on 30 November in Vietnam. AWS marks these results **Estimated**; usage for 30 November has not appeared in this response.
 
 | Service | AWS-recorded usage in Singapore | Unblended cost (USD) |

@@ -12,7 +12,16 @@ Open **Lambda → Functions → API/worker → Monitor → View CloudWatch logs*
 
 The template creates `/aws/lambda/<stack>-api` and `/aws/lambda/<stack>-review` with seven-day retention. Use redacted evidence; do not log entire CVs, cookies, or request bodies for screenshots.
 
-> **Image 5.4.9-A — to be added:** API/worker REPORT records, retention, and observation window without account ID or sensitive content.
+**Image 5.4.9-A — worker logs in the synthetic submission window.**
+
+1. Open `/aws/lambda/jd-match-cv-demo-review`; retention shows **1 week**.
+2. Open stream `2026/11/30/[$LATEST]c24c9eb5f28c43c3ad81ee53cca0e2c9`.
+3. Read START **04:32:20.856Z**, END/REPORT **04:32:21.951Z**, RequestId `de1ee79c-5491-4f67-8bbd-0f2e616e7751`. Duration **1094.68 ms**, Billed **1583 ms**, Max Memory **122 MB**, Init **487.85 ms**.
+4. Correlate the item in 5.4.8: `reviewedAt=04:32:21.891Z`, `reviewState=completed`. Successful logs contain no application ID; this is data/time correlation, not a distributed trace. An API REPORT for the same window was not captured in this image set.
+
+![Retention và log stream / Retention and log stream](../../../images/jd-match-cv/e2e-2026-11-30/30-worker-log-streams.jpg)
+
+![Worker START END REPORT](../../../images/jd-match-cv/e2e-2026-11-30/31-worker-invocation-log.jpg)
 
 ### 2. Inspect the alarms
 
@@ -26,7 +35,15 @@ Open **CloudWatch → Alarms → All alarms** and filter by stack name.
 
 `TreatMissingData=notBreaching` does not prove successful traffic. Partial batch failures also require backlog, queue, and application-state checks, not only Errors. These alarms have no AlarmActions, so they do not automatically send email. Budget alerts are separate.
 
-> **Image 5.4.9-B — to be added:** Three alarms, thresholds, observed states, and configured Actions. Do not replace an observed state with OK in the report.
+**Image 5.4.9-B — observed alarms and notification limit.**
+
+1. Filter `jd-match-cv-demo` under **CloudWatch → Alarms**.
+2. Inspect `review-errors`, `review-backlog` and `review-dead-letters`; all were **OK** during capture.
+3. **Details → Actions** shows **No actions**. Automated incident notification is incomplete until a recipient/action and delivery check are configured.
+
+![CloudWatch alarm và ngưỡng / Alarm and threshold](../../../images/jd-match-cv/e2e-2026-11-30/38-cloudwatch-error-alarm.jpg)
+
+![Ba alarm OK, No actions / Three OK alarms, no actions](../../../images/jd-match-cv/e2e-2026-11-30/annotated/39-cloudwatch-three-alarms-annotated.jpg)
 
 ### 3. Troubleshoot by layer
 
@@ -40,13 +57,13 @@ Open **CloudWatch → Alarms → All alarms** and filter by stack name.
 | Manual CV | Readable text and document format | Human review; not automatically an infrastructure fault |
 | Failure queue message | Error, record age, source item | Preserve investigation data; metadata is not a replayable CV payload |
 
-### 4. Costs, rollback, and cleanup
+### 4. Costs, rollback, and production retirement
 
 Use **Billing and Cost Management → Budgets / Cost Explorer** after data refresh. The existing account's USD 5 budget is an alert, not a spending cap. This template does not create a new lab budget. State account/region scope and billing delay with any cost result.
 
 If an update breaks acceptance checks, restore the preserved code/template through the reviewed rollback plan while retaining application data. Code rollback does not restore changed data. Verify old packages still exist despite the artifact bucket's 30-day lifecycle.
 
-Use [Resource cleanup]({{< relref "5-Workshop/5.6-Cleanup" >}}) only for the approved disposable lab. Retained buckets, objects, logs, and alarms can remain billable after the local machine shuts down. Do not delete the live application to finish a workshop.
+Section [Clean up]({{< relref "5-Workshop/5.6-Cleanup" >}}) documents and verifies removing the isolated lab stacks `jd-match-cv-workshop` and `jd-match-cv-workshop-artifacts` (including emptying `CvBucket` and deleting the retained `ArtifactBucket`) to avoid ongoing costs after lab testing, while keeping the `jd-match-cv-demo` environment intact for demo review.
 
 **Acceptance:** logs/metrics tied to the test, understood error and recovery limits, and recorded retained resources. Historical measurements and costs remain under [Verification, monitoring, and costs]({{< relref "5-Workshop/5.5-Verification" >}}).
 
