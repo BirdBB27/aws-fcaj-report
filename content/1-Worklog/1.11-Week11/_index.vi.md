@@ -6,20 +6,20 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-### Mục tiêu dự kiến tuần 11:
+### Mục tiêu tuần 11:
 
-* Dự kiến tinh chỉnh và hoàn thiện không gian làm việc của Nhà tuyển dụng (`#hr`) trên **JD Match CV** (cấu hình trọng số, tiêu chí bắt buộc, khóa tiêu chí khi có CV đầu tiên, xem điểm số và xác nhận đoạn bằng chứng CV).
-* Dự kiến tái hiện từng bước triển khai **JD Match CV** trên AWS, chụp ảnh màn hình minh họa và biên soạn chi tiết mục **5. Workshop (`5-Workshop`)** song ngữ Việt – Anh, đồng thời hoàn thiện **Blog 2** và **Blog 3**.
+* Sau khi hoàn tất **Workshop JD Match CV** ở Tuần 10, tập trung hoàn thành các bài lab chuyên sâu còn lại trong lộ trình học **First Cloud AI Journey (FCAJ)** (bảo mật IAM Least Privilege, CloudWatch Observability).
+* Hệ thống hóa kiến thức theo **AWS Well-Architected Framework** (6 trụ cột), thực hành kiểm soát chi phí với AWS Cost Explorer / Budgets và ôn tập định hướng chứng chỉ **AWS Certified Solutions Architect – Associate (SAA-C03)**.
 
-### Các công việc dự kiến triển khai trong tuần này:
-| Thứ | Công việc dự kiến | Ngày dự kiến bắt đầu | Ngày dự kiến hoàn thành | Nguồn tài liệu |
+### Các công việc cần triển khai trong tuần này:
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Tinh chỉnh luồng chấm điểm & trích xuất bằng chứng CV PDF trên khu vực HR (`#hr`), tái hiện từng bước triển khai **JD Match CV** trên AWS và chụp ảnh màn hình minh họa | 30/11/2026 | 30/11/2026 | <https://rzknkxhn4fzh7jyinbmeckhtba0mwxmp.lambda-url.ap-southeast-1.on.aws/>, <https://workshop-sample.awsfcaj.com/vi/5-workshop/> |
-| 4 | Biên soạn và dịch thuật song ngữ Việt – Anh mục **5. Workshop** trên Hugo, kiểm tra hiển thị hình ảnh và sơ đồ kiến trúc trên Hugo Local Server | 02/12/2026 | 02/12/2026 | <https://workshop-sample.awsfcaj.com/vi/5-workshop/5.1-workshop-overview/> |
-| 5 | Viết và cập nhật tiếp **Blog 2**, **Blog 3** vào mục `3-BlogsPosted` và tổng hợp các sự kiện đã tham gia vào mục `4-EventParticipated` | 03/12/2026 | 03/12/2026 | <https://workshop-sample.awsfcaj.com/vi/3-blogsposted/>, <https://workshop-sample.awsfcaj.com/vi/4-eventparticipated/> |
+| 2 | Hoàn thành các bài lab chuyên sâu còn lại trong chương trình **AWS Study Group / FCAJ** về phân quyền **IAM Least Privilege**, Security Best Practices và giám sát qua **Amazon CloudWatch** | 30/11/2026 | 30/11/2026 | <https://000022.awsfcaj.com/vi/>, <https://000066.awsfcaj.com/vi/> |
+| 4 | Ôn tập thiết kế hệ thống theo **AWS Well-Architected Framework** (6 trụ cột) và thực hành kiểm tra, tối ưu hóa chi phí thực tế bằng **AWS Cost Explorer** và **AWS Budgets** | 02/12/2026 | 02/12/2026 | <https://aws.amazon.com/architecture/well-architected/>, <https://000007.awsfcaj.com/vi/> |
+| 5 | Tổng hợp kiến thức trọng tâm hướng tới **AWS Certified Solutions Architect – Associate (SAA-C03)** và hoàn chỉnh bản thảo mục **6. Tự đánh giá** (`6-Self-evaluation`) cùng mục **7. Chia sẻ & Đóng góp ý kiến** (`7-Feedback`) | 03/12/2026 | 03/12/2026 | <https://workshop-sample.awsfcaj.com/vi/6-self-evaluation/>, <https://workshop-sample.awsfcaj.com/vi/7-feedback/> |
 
-### Kết quả dự kiến đạt được tuần 11:
+### Kết quả đạt được tuần 11:
 
-* Dự kiến hoàn thiện toàn bộ luồng nghiệp vụ Ứng viên và Nhà tuyển dụng trên hệ thống **JD Match CV** chạy ổn định trên AWS Lambda Function URL.
-* Dự kiến hoàn thành mục **5. Workshop** song ngữ Việt – Anh về xây dựng và triển khai **JD Match CV** trên AWS kèm đầy đủ ảnh chụp màn hình và hướng dẫn dọn dẹp tài nguyên.
-* Dự kiến hoàn thiện đủ 3 bài viết ở mục **3. Các bài blogs đã đăng** và cập nhật mục **4. Các events đã tham gia**.
+* Hoàn tất toàn bộ các bài lab thực hành chuyên sâu trong lộ trình đào tạo của chương trình **FCAJ** và nắm vững các nguyên tắc bảo mật, giám sát hệ thống trên AWS.
+* Hệ thống hóa được phương pháp đánh giá kiến trúc theo **6 trụ cột AWS Well-Architected**, sẵn sàng cho giai đoạn kiểm tra chứng chỉ AWS Solutions Architect – Associate.
+* Hoàn chỉnh nội dung dự thảo cho phần Tự đánh giá và Chia sẻ/Đóng góp ý kiến trên báo cáo thực tập.

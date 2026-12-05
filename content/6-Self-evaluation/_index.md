@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship at **Amazon Web Services Vietnam Co., Ltd.** under the **First Cloud AI Journey (FCAJ)** program from **21/09/2026** to **21/12/2026**, I had the opportunity to learn, practice, and apply my academic foundation to real-world cloud computing workloads on AWS.
+During my internship at **Amazon Web Services Vietnam Co., Ltd.** under the **First Cloud AI Journey (FCAJ)** program from **22/09/2026** to **21/12/2026**, I had the opportunity to learn, practice, and apply my academic foundation to real-world cloud computing workloads on AWS.
 
 I completed hands-on labs covering core AWS services, contributed to designing and deploying the **JD Match CV** project (a serverless recruitment and CV-to-JD matching platform built with AWS Lambda, Amazon DynamoDB, Amazon S3, Amazon SQS, Amazon CloudWatch, and AWS SAM), wrote technical blog posts, and participated in AWS community events. Through these activities, I significantly improved my skills in **cloud architecture design, Infrastructure as Code (IaC), cost optimization, technical documentation, teamwork, and progress reporting**.
 

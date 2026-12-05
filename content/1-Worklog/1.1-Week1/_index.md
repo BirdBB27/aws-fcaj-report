@@ -1,6 +1,6 @@
 ---
 title: "Week 1 Worklog"
-date: 2026-09-21
+date: 2026-09-22
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
@@ -15,8 +15,8 @@ pre: " <b> 1.1. </b> "
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | Attend onboarding session with FCAJ members; Review internship guidelines, AWS Global Infrastructure, create an AWS Free Tier account, and configure AWS Budgets | 09/21/2026 | 09/21/2026 | <https://cloudjourney.awsfcaj.com/>, <https://000001.awsfcaj.com/>, <https://000007.awsfcaj.com/> |
-| 4 | Learn AWS IAM (Users, Groups, Roles, Policies), enable MFA, and explore AWS Support; **Practice:** Install and configure command-line operations with AWS CLI | 09/23/2026 | 09/23/2026 | <https://000002.awsfcaj.com/>, <https://000009.awsfcaj.com/>, <https://000011.awsfcaj.com/> |
+| 3 | Attend onboarding session with FCAJ members; Review internship guidelines, AWS Global Infrastructure, create an AWS Free Tier account, and configure AWS Budgets | 09/22/2026 | 09/22/2026 | <https://cloudjourney.awsfcaj.com/>, <https://000001.awsfcaj.com/>, <https://000007.awsfcaj.com/> |
+| 5 | Learn AWS IAM (Users, Groups, Roles, Policies), enable MFA, and explore AWS Support; **Practice:** Install and configure command-line operations with AWS CLI | 09/24/2026 | 09/24/2026 | <https://000002.awsfcaj.com/>, <https://000009.awsfcaj.com/>, <https://000011.awsfcaj.com/> |
 | 6 | Study Amazon EC2 (AMIs, Instance Types, EBS, Security Groups, IAM Roles for EC2); **Practice:** Launch an EC2 Linux instance, connect via SSH, attach an EBS volume, and clean up lab resources | 09/25/2026 | 09/25/2026 | <https://000004.awsfcaj.com/>, <https://000048.awsfcaj.com/>, <https://000049.awsfcaj.com/> |
 
 ### Week 1 Achievements:

@@ -1,6 +1,6 @@
 ---
 title: "Worklog Tuần 1"
-date: 2026-09-21
+date: 2026-09-22
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
@@ -15,8 +15,8 @@ pre: " <b> 1.1. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | Họp định hướng (Onboarding), làm quen thành viên FCAJ; Tìm hiểu quy định thực tập, AWS Global Infrastructure, tạo tài khoản AWS Free Tier và thiết lập cảnh báo chi phí với AWS Budgets | 21/09/2026 | 21/09/2026 | <https://cloudjourney.awsfcaj.com/vi/>, <https://000001.awsfcaj.com/vi/>, <https://000007.awsfcaj.com/vi/> |
-| 4 | Tìm hiểu AWS IAM (Users, Groups, Roles, Policies), kích hoạt MFA và tìm hiểu AWS Support; **Thực hành:** Cài đặt và cấu hình thao tác dòng lệnh với AWS CLI | 23/09/2026 | 23/09/2026 | <https://000002.awsfcaj.com/vi/>, <https://000009.awsfcaj.com/vi/>, <https://000011.awsfcaj.com/vi/> |
+| 3 | Họp định hướng (Onboarding), làm quen thành viên FCAJ; Tìm hiểu quy định thực tập, AWS Global Infrastructure, tạo tài khoản AWS Free Tier và thiết lập cảnh báo chi phí với AWS Budgets | 22/09/2026 | 22/09/2026 | <https://cloudjourney.awsfcaj.com/vi/>, <https://000001.awsfcaj.com/vi/>, <https://000007.awsfcaj.com/vi/> |
+| 5 | Tìm hiểu AWS IAM (Users, Groups, Roles, Policies), kích hoạt MFA và tìm hiểu AWS Support; **Thực hành:** Cài đặt và cấu hình thao tác dòng lệnh với AWS CLI | 24/09/2026 | 24/09/2026 | <https://000002.awsfcaj.com/vi/>, <https://000009.awsfcaj.com/vi/>, <https://000011.awsfcaj.com/vi/> |
 | 6 | Tìm hiểu Amazon EC2 (AMI, Instance Types, EBS, Security Groups, IAM Roles for EC2); **Thực hành:** Khởi tạo EC2 Linux instance, kết nối SSH, gắn thêm EBS volume và dọn dẹp tài nguyên cuối tuần | 25/09/2026 | 25/09/2026 | <https://000004.awsfcaj.com/vi/>, <https://000048.awsfcaj.com/vi/>, <https://000049.awsfcaj.com/vi/> |
 
 ### Kết quả đạt được tuần 1:

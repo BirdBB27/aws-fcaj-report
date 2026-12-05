@@ -15,7 +15,7 @@ pre: " <b> 1.9. </b> "
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | 2 | Align with Mentor on the **JD Match CV** scope and design the Serverless AWS architecture (`ap-southeast-1`: AWS Lambda Function URL, Amazon S3, Amazon DynamoDB, Amazon SQS, CloudWatch) | 11/16/2026 | 11/16/2026 | <https://workshop-sample.awsfcaj.com/2-proposal/>, <https://000078.awsfcaj.com/> |
-| 4 | Define Candidate/HR role-based access control (criteria locking upon first CV) and estimate monthly operational costs using the **AWS Pricing Calculator** | 11/18/2026 | 11/18/2026 | <https://cloudjourney.awsfcaj.com/3-optimize/>, <https://calculator.aws/>, <https://000007.awsfcaj.com/> |
+| 3 | Define Candidate/HR role-based access control (criteria locking upon first CV) and estimate monthly operational costs using the **AWS Pricing Calculator** | 11/17/2026 | 11/17/2026 | <https://cloudjourney.awsfcaj.com/3-optimize/>, <https://calculator.aws/>, <https://000007.awsfcaj.com/> |
 | 6 | Author and publish the bilingual **Project Proposal** for **JD Match CV** on the Hugo report site and submit it to the Mentor for feedback | 11/20/2026 | 11/20/2026 | <https://workshop-sample.awsfcaj.com/2-proposal/> |
 
 ### Week 9 Achievements:

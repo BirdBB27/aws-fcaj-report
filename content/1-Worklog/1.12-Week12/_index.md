@@ -8,17 +8,17 @@ pre: " <b> 1.12. </b> "
 
 ### Week 12 Planned Objectives:
 
-* Plan to conduct end-to-end verification of **JD Match CV**, record project acceptance metrics, and perform AWS resource cleanup to avoid unexpected billing charges.
-* Plan to complete section **6. Self-Assessment (`6-Self-evaluation`)** and section **7. Sharing and Feedback (`7-Feedback`)**, review bilingual content, and deploy the final Hugo internship report website.
+* Plan to finalize the **First Cloud AI Journey (FCAJ)** learning curriculum, audit all lab resources created during the program, and perform full **AWS Resource Cleanup** to avoid unintended charges.
+* Plan to finalize section **6. Self-Assessment (`6-Self-evaluation`)** and section **7. Sharing and Feedback (`7-Feedback`)**, conduct a full audit of the bilingual Hugo report, and conclude the FCAJ learning track.
 
 ### Planned Tasks for This Week:
 | Day | Planned Task | Planned Start Date | Planned Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
-| 2 | Perform end-to-end validation of **JD Match CV** workflows, record actual AWS billing metrics, and execute **Resource Cleanup** for temporary lab/test environments | 12/07/2026 | 12/07/2026 | <https://rzknkxhn4fzh7jyinbmeckhtba0mwxmp.lambda-url.ap-southeast-1.on.aws/>, <https://workshop-sample.awsfcaj.com/5-workshop/5.6-cleanup/> |
-| 4 | Complete section **6. Self-Assessment** and section **7. Sharing and Feedback**; audit the entire bilingual Hugo website (links, spelling, personal profile) | 12/09/2026 | 12/09/2026 | <https://workshop-sample.awsfcaj.com/6-self-evaluation/>, <https://workshop-sample.awsfcaj.com/7-feedback/> |
-| 6 | Build and deploy the production Hugo report website, submit the final report URL to the Mentor, and conclude the First Cloud AI Journey internship program | 12/11/2026 | 12/21/2026 | <https://000057.awsfcaj.com/>, <https://000094.awsfcaj.com/> |
+| 2 | Audit all AWS lab resources created across the FCAJ curriculum, verify billing in **AWS Budgets / Cost Explorer**, and execute full **Resource Cleanup** | 12/07/2026 | 12/07/2026 | <https://000007.awsfcaj.com/>, <https://workshop-sample.awsfcaj.com/5-workshop/5.6-cleanup/> |
+| 4 | Complete all **FCAJ** program wrap-up requirements and conduct a comprehensive audit of the bilingual Hugo report (links, images, and spelling across all 7 sections) | 12/09/2026 | 12/09/2026 | <https://workshop-sample.awsfcaj.com/6-self-evaluation/>, <https://workshop-sample.awsfcaj.com/7-feedback/> |
+| 6 | Build and deploy the final production Hugo report website, submit the completed link to the Mentor, and conclude the **First Cloud AI Journey (FCAJ)** program | 12/11/2026 | 12/21/2026 | <https://000057.awsfcaj.com/>, <https://000094.awsfcaj.com/> |
 
 ### Expected Achievements for Week 12:
 
-* Expected to gather all acceptance artifacts for **JD Match CV** and safely clean up temporary billable AWS resources.
-* Expected to complete 100% of all 7 sections of the bilingual **First Cloud AI Journey Internship Report** in Hugo and submit the final deployment on schedule.
+* Expected to clean up all temporary billable AWS lab resources and complete 100% of the **First Cloud AI Journey (FCAJ)** learning track requirements.
+* Expected to finalize and submit all 7 bilingual sections of the **First Cloud AI Journey Internship Report** in Hugo on schedule.

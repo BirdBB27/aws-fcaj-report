@@ -15,8 +15,8 @@ pre: " <b> 1.5. </b> "
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Tìm hiểu AWS Lambda (Python runtime, IAM Execution Role); **Thực hành:** Xây dựng Backend Serverless kết hợp AWS Lambda với Amazon S3 và Amazon DynamoDB theo sự kiện | 19/10/2026 | 19/10/2026 | <https://000022.awsfcaj.com/vi/>, <https://000078.awsfcaj.com/vi/>, <https://000133.awsfcaj.com/vi/> |
-| 3 | Tìm hiểu kiến trúc hướng sự kiện với Amazon SQS, Amazon SNS; **Thực hành:** Điều phối quy trình xử lý dữ liệu nhiều bước với AWS Step Functions (Retry/Catch) | 20/10/2026 | 20/10/2026 | <https://000077.awsfcaj.com/vi/>, <https://000083.awsfcaj.com/vi/>, <https://000047.awsfcaj.com/vi/> |
-| 5 | **Thực hành:** Giám sát, ghi log và truy vết phân tán cho luồng xử lý Serverless bằng Amazon CloudWatch và AWS X-Ray | 22/10/2026 | 22/10/2026 | <https://000008.awsfcaj.com/vi/>, <https://000085.awsfcaj.com/vi/>, <https://000140.awsfcaj.com/vi/> |
+| 5 | Tìm hiểu kiến trúc hướng sự kiện với Amazon SQS, Amazon SNS; **Thực hành:** Điều phối quy trình xử lý dữ liệu nhiều bước với AWS Step Functions (Retry/Catch) | 22/10/2026 | 22/10/2026 | <https://000077.awsfcaj.com/vi/>, <https://000083.awsfcaj.com/vi/>, <https://000047.awsfcaj.com/vi/> |
+| 6 | **Thực hành:** Giám sát, ghi log và truy vết phân tán cho luồng xử lý Serverless bằng Amazon CloudWatch và AWS X-Ray | 23/10/2026 | 23/10/2026 | <https://000008.awsfcaj.com/vi/>, <https://000085.awsfcaj.com/vi/>, <https://000140.awsfcaj.com/vi/> |
 
 ### Kết quả đạt được tuần 5:
 

@@ -15,7 +15,7 @@ pre: " <b> 1.2. </b> "
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Tìm hiểu kiến trúc Amazon VPC: CIDR block, Public/Private Subnet, Route Tables, Internet Gateway (IGW) và NAT Gateway | 28/09/2026 | 28/09/2026 | <https://000003.awsfcaj.com/vi/> |
-| 3 | **Thực hành:** Thiết kế và khởi tạo Custom VPC Multi-AZ, cấu hình Security Groups / Network ACLs và giám sát lưu lượng với VPC Flow Logs | 29/09/2026 | 29/09/2026 | <https://000092.awsfcaj.com/vi/>, <https://000074.awsfcaj.com/vi/> |
+| 4 | **Thực hành:** Thiết kế và khởi tạo Custom VPC Multi-AZ, cấu hình Security Groups / Network ACLs và giám sát lưu lượng với VPC Flow Logs | 30/09/2026 | 30/09/2026 | <https://000092.awsfcaj.com/vi/>, <https://000074.awsfcaj.com/vi/> |
 | 5 | Tìm hiểu kết nối liên mạng với VPC Peering, quản lý mạng tập trung với AWS Transit Gateway và DNS lai với Amazon Route 53 | 01/10/2026 | 01/10/2026 | <https://000019.awsfcaj.com/vi/>, <https://000020.awsfcaj.com/vi/>, <https://000010.awsfcaj.com/vi/> |
 | 6 | **Thực hành:** Quản lý và truy cập máy chủ EC2 trong Private Subnet an toàn bằng AWS Systems Manager Session Manager (không cần mở port 22 hay Bastion Host) | 02/10/2026 | 02/10/2026 | <https://000031.awsfcaj.com/vi/>, <https://000058.awsfcaj.com/vi/> |
 

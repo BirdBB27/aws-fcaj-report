@@ -15,7 +15,7 @@ pre: " <b> 1.9. </b> "
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Trao đổi với Mentor để chốt đề tài **JD Match CV** và thiết kế sơ đồ kiến trúc Serverless trên AWS (`ap-southeast-1`: AWS Lambda Function URL, Amazon S3, Amazon DynamoDB, Amazon SQS, CloudWatch) | 16/11/2026 | 16/11/2026 | <https://workshop-sample.awsfcaj.com/vi/2-proposal/>, <https://000078.awsfcaj.com/vi/> |
-| 4 | Phân tích phân quyền Ứng viên / Nhà tuyển dụng (khóa tiêu chí từ CV đầu tiên) và ước tính chi phí vận hành hàng tháng bằng **AWS Pricing Calculator** | 18/11/2026 | 18/11/2026 | <https://cloudjourney.awsfcaj.com/vi/3-optimize/>, <https://calculator.aws/>, <https://000007.awsfcaj.com/vi/> |
+| 3 | Phân tích phân quyền Ứng viên / Nhà tuyển dụng (khóa tiêu chí từ CV đầu tiên) và ước tính chi phí vận hành hàng tháng bằng **AWS Pricing Calculator** | 17/11/2026 | 17/11/2026 | <https://cloudjourney.awsfcaj.com/vi/3-optimize/>, <https://calculator.aws/>, <https://000007.awsfcaj.com/vi/> |
 | 6 | Biên soạn và đưa toàn bộ nội dung **Bản đề xuất (Proposal)** cho **JD Match CV** lên website báo cáo Hugo (song ngữ Việt – Anh), gửi Mentor góp ý | 20/11/2026 | 20/11/2026 | <https://workshop-sample.awsfcaj.com/vi/2-proposal/> |
 
 ### Kết quả đạt được tuần 9:

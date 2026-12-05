@@ -1,12 +1,12 @@
 ---
 title: "Nhật ký công việc"
-date: 2026-09-21
+date: 2026-09-22
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Trong suốt quá trình thực tập **12 tuần** (từ ngày **21/09/2026** đến ngày **21/12/2026**) tại chương trình **First Cloud AI Journey (FCAJ)**, nhật ký công việc (Worklog) ghi lại chi tiết lộ trình nghiên cứu nền tảng AWS Cloud (Tuần 1–5), chuyên sâu Data Engineering, Analytics & AI/ML (Tuần 6–8), đến quá trình thiết kế, triển khai và xây dựng bài hướng dẫn Workshop cho dự án **JD Match CV** (hệ thống ứng tuyển và đối chiếu CV PDF theo tiêu chí tuyển dụng trên AWS).
+Trong suốt quá trình thực tập **12 tuần** (từ ngày **22/09/2026** đến ngày **21/12/2026**) tại chương trình **First Cloud AI Journey (FCAJ)**, nhật ký công việc (Worklog) ghi lại chi tiết lộ trình nghiên cứu nền tảng AWS Cloud (Tuần 1–5), chuyên sâu Data Engineering, Analytics & AI/ML (Tuần 6–8), đến quá trình thiết kế, triển khai và xây dựng bài hướng dẫn Workshop cho dự án **JD Match CV** (hệ thống ứng tuyển và đối chiếu CV PDF theo tiêu chí tuyển dụng trên AWS).
 
 Nội dung công việc của từng tuần được phân bổ cụ thể như sau:
 
@@ -28,8 +28,8 @@ Nội dung công việc của từng tuần được phân bổ cụ thể như 
 
 **Tuần 9:** [Thiết kế kiến trúc hệ thống JD Match CV trên AWS và hoàn thiện Bản đề xuất dự án (Proposal)](1.9-week9/)
 
-**Tuần 10:** [Triển khai ứng dụng JD Match CV lên AWS Lambda Function URL và xuất bản Blog kỹ thuật số 1](1.10-week10/)
+**Tuần 10:** [Triển khai hệ thống, hoàn thiện xong Workshop JD Match CV trên AWS và xuất bản các bài Blogs](1.10-week10/)
 
-**Tuần 11 (Dự kiến):** [Hoàn thiện luồng chấm điểm CV–JD cho HR, biên soạn tài liệu hướng dẫn Workshop JD Match CV và bổ sung Blogs](1.11-week11/)
+**Tuần 11:** [Hoàn tất các học phần chuyên sâu trên FCAJ, ôn tập kiến trúc AWS Well-Architected và tối ưu chi phí](1.11-week11/)
 
-**Tuần 12 (Dự kiến):** [Kiểm thử toàn diện, dọn dẹp tài nguyên (Cleanup), tự đánh giá và hoàn thiện Báo cáo thực tập](1.12-week12/)
+**Tuần 12 (Dự kiến):** [Hoàn tất lộ trình học trên FCAJ, dọn dẹp tài nguyên (Cleanup), tự đánh giá và nộp Báo cáo thực tập](1.12-week12/)

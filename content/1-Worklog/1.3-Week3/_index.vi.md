@@ -15,7 +15,7 @@ pre: " <b> 1.3. </b> "
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | Tìm hiểu Amazon S3 (Buckets, Storage Classes, Static Website Hosting) và bảo mật S3 (Bucket Policy, Block Public Access); **Thực hành:** Mã hóa dữ liệu với AWS KMS và phát hiện dữ liệu nhạy cảm với Amazon Macie | 05/10/2026 | 05/10/2026 | <https://000057.awsfcaj.com/vi/>, <https://000069.awsfcaj.com/vi/>, <https://000033.awsfcaj.com/vi/>, <https://000090.awsfcaj.com/vi/> |
-| 4 | Tìm hiểu quản lý vòng đời dữ liệu (S3 Lifecycle Rules, Data Lifecycle Manager, AWS Backup) và phân phối nội dung qua Amazon CloudFront | 07/10/2026 | 07/10/2026 | <https://000088.awsfcaj.com/vi/>, <https://000013.awsfcaj.com/vi/>, <https://000094.awsfcaj.com/vi/> |
+| 3 | Tìm hiểu quản lý vòng đời dữ liệu (S3 Lifecycle Rules, Data Lifecycle Manager, AWS Backup) và phân phối nội dung qua Amazon CloudFront | 06/10/2026 | 06/10/2026 | <https://000088.awsfcaj.com/vi/>, <https://000013.awsfcaj.com/vi/>, <https://000094.awsfcaj.com/vi/> |
 | 5 | **Thực hành:** Triển khai kết nối riêng tư từ VPC đến Amazon S3 qua VPC Gateway Endpoint & Interface Endpoint, đánh giá hiệu suất lưu trữ và tìm hiểu AWS Storage Gateway | 08/10/2026 | 08/10/2026 | <https://000111.awsfcaj.com/vi/>, <https://000068.awsfcaj.com/vi/>, <https://000024.awsfcaj.com/vi/> |
 
 ### Kết quả đạt được tuần 3:

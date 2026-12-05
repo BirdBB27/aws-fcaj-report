@@ -23,7 +23,7 @@ chapter: false
 
 - **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
 
-- **Thời gian thực tập:** Từ ngày 21/09/2026 đến ngày 21/12/2026
+- **Thời gian thực tập:** Từ ngày 22/09/2026 đến ngày 21/12/2026
 
 ![Ảnh đại diện của bạn](/images/avatar.png?v=2)
 

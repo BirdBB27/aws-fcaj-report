@@ -1,12 +1,12 @@
 ---
 title: "Worklog"
-date: 2026-09-21
+date: 2026-09-22
 weight: 1
 chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Throughout the **12-week** internship program (from **09/21/2026** to **12/21/2026**) at **First Cloud AI Journey (FCAJ)**, this worklog documents the weekly progression from AWS Cloud fundamentals (Weeks 1–5) and Data Engineering, Analytics & AI/ML specialization (Weeks 6–8) to designing, deploying, and authoring the hands-on Workshop for the **JD Match CV** project (a serverless recruitment and PDF CV-to-JD matching system on AWS).
+Throughout the **12-week** internship program (from **09/22/2026** to **12/21/2026**) at **First Cloud AI Journey (FCAJ)**, this worklog documents the weekly progression from AWS Cloud fundamentals (Weeks 1–5) and Data Engineering, Analytics & AI/ML specialization (Weeks 6–8) to designing, deploying, and authoring the hands-on Workshop for the **JD Match CV** project (a serverless recruitment and PDF CV-to-JD matching system on AWS).
 
 The weekly breakdown of tasks and achievements is organized as follows:
 
@@ -28,8 +28,8 @@ The weekly breakdown of tasks and achievements is organized as follows:
 
 **Week 9:** [Designing the JD Match CV AWS Architecture and Finalizing the Project Proposal](1.9-week9/)
 
-**Week 10:** [Deploying JD Match CV on AWS Lambda Function URL and Publishing Technical Blog 1](1.10-week10/)
+**Week 10:** [Deploying JD Match CV, Completing the Hands-On AWS Workshop, and Publishing Technical Blogs](1.10-week10/)
 
-**Week 11 (Planned):** [Finalizing HR CV–JD Scoring Workflows, Authoring the JD Match CV Workshop, and Completing Blogs](1.11-week11/)
+**Week 11:** [Completing Advanced FCAJ Learning Modules, AWS Well-Architected Review, and Cost Optimization](1.11-week11/)
 
-**Week 12 (Planned):** [End-to-End Testing, Resource Cleanup, Self-Assessment, and Finalizing the Internship Report](1.12-week12/)
+**Week 12 (Planned):** [Completing the FCAJ Learning Track, Resource Cleanup, Self-Assessment, and Final Report Submission](1.12-week12/)

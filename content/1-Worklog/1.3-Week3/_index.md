@@ -15,7 +15,7 @@ pre: " <b> 1.3. </b> "
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | 2 | Study Amazon S3 (Buckets, Storage Classes, Static Website Hosting) and S3 security best practices (Bucket Policies, Block Public Access); **Practice:** Encrypt data with AWS KMS and discover sensitive data using Amazon Macie | 10/05/2026 | 10/05/2026 | <https://000057.awsfcaj.com/>, <https://000069.awsfcaj.com/>, <https://000033.awsfcaj.com/>, <https://000090.awsfcaj.com/> |
-| 4 | Explore S3 Lifecycle Rules, automate snapshots using Data Lifecycle Manager, implement backup plans with AWS Backup, and configure content delivery with Amazon CloudFront | 10/07/2026 | 10/07/2026 | <https://000088.awsfcaj.com/>, <https://000013.awsfcaj.com/>, <https://000094.awsfcaj.com/> |
+| 3 | Explore S3 Lifecycle Rules, automate snapshots using Data Lifecycle Manager, implement backup plans with AWS Backup, and configure content delivery with Amazon CloudFront | 10/06/2026 | 10/06/2026 | <https://000088.awsfcaj.com/>, <https://000013.awsfcaj.com/>, <https://000094.awsfcaj.com/> |
 | 5 | **Practice:** Configure private access to Amazon S3 from a VPC via VPC Gateway & Interface Endpoints, benchmark storage performance, and explore AWS Storage Gateway | 10/08/2026 | 10/08/2026 | <https://000111.awsfcaj.com/>, <https://000068.awsfcaj.com/>, <https://000024.awsfcaj.com/> |
 
 ### Week 3 Achievements:

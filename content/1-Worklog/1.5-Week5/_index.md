@@ -15,8 +15,8 @@ pre: " <b> 1.5. </b> "
 | Day | Task | Start Date | Completion Date | Reference Material |
 | --- | --- | --- | --- | --- |
 | 2 | Study AWS Lambda (Python runtime, IAM Execution Roles); **Practice:** Build event-driven Serverless backends integrating AWS Lambda with Amazon S3 and Amazon DynamoDB | 10/19/2026 | 10/19/2026 | <https://000022.awsfcaj.com/>, <https://000078.awsfcaj.com/>, <https://000133.awsfcaj.com/> |
-| 3 | Explore event-driven messaging with Amazon SQS and Amazon SNS; **Practice:** Orchestrate multi-step workflows with AWS Step Functions (Retry/Catch) | 10/20/2026 | 10/20/2026 | <https://000077.awsfcaj.com/>, <https://000083.awsfcaj.com/>, <https://000047.awsfcaj.com/> |
-| 5 | **Practice:** Set up logging, monitoring, and distributed tracing for Serverless pipelines using Amazon CloudWatch and AWS X-Ray | 10/22/2026 | 10/22/2026 | <https://000008.awsfcaj.com/>, <https://000085.awsfcaj.com/>, <https://000140.awsfcaj.com/> |
+| 5 | Explore event-driven messaging with Amazon SQS and Amazon SNS; **Practice:** Orchestrate multi-step workflows with AWS Step Functions (Retry/Catch) | 10/22/2026 | 10/22/2026 | <https://000077.awsfcaj.com/>, <https://000083.awsfcaj.com/>, <https://000047.awsfcaj.com/> |
+| 6 | **Practice:** Set up logging, monitoring, and distributed tracing for Serverless pipelines using Amazon CloudWatch and AWS X-Ray | 10/23/2026 | 10/23/2026 | <https://000008.awsfcaj.com/>, <https://000085.awsfcaj.com/>, <https://000140.awsfcaj.com/> |
 
 ### Week 5 Achievements:
 
