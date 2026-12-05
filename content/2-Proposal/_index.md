@@ -41,6 +41,14 @@ React 19/TypeScript/Vite/CSS frontend; Node.js 22 ESM backend. Local storage is 
 
 **Current source:** project repository [Match-JD-CV](https://github.com/HauTrungThanh/Match-JD-CV), branch `main`, revision `d350ca3a4cb40bd83214fe92adc490ac27f6a663`. **AWS:** existing website stack `jd-match-cv-demo` was updated on 1 December 2026 through change set `match-jd-cv-main-d350ca3-20261201`. The change-set name and CloudFormation status do not independently verify the running package hash. **Verification:** E2E evidence dated 30 November predates this update; HR CV download had an authentication failure, so it does not establish that the updated revision passed E2E. Do not report unmeasured work as complete.
 
+**Team Roles (`HauTrungThanh/Match-JD-CV`):**
+
+| Member | Role | Branch | Scope |
+|---|---|---|---|
+| Hấu Trung Thành | UI Design | `feat/ui-design` | User journeys, UI/UX, design system, responsive/accessibility, and frontend verification. |
+| Cao Thái Khang | Data Management | `feat/auth-profile-docs` | Data model, API/data authorization, profile/CV/application persistence and consistency. |
+| Đỗ Anh Kiệt | System Architecture | `feat/worker-matching-comm` | Application/AWS architecture, diagrams (D01–D05), SAM/CloudFormation (IaC), IAM, CI/package, deployment, monitoring (CloudWatch/Budgets), and rollback. |
+
 ### 5. Timeline & Milestones
 
 | Stage | Period | Content |

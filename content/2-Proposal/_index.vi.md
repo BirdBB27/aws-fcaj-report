@@ -41,6 +41,14 @@ Giao diện dùng React 19/TypeScript/Vite/CSS; backend dùng Node.js 22 ESM. M�
 
 **Mã nguồn hiện hành:** kho mã nguồn dự án [Match-JD-CV](https://github.com/HauTrungThanh/Match-JD-CV), nhánh `main`, commit `d350ca3a4cb40bd83214fe92adc490ac27f6a663`. **AWS:** stack website hiện có `jd-match-cv-demo` được cập nhật ngày 01/12/2026 qua change set `match-jd-cv-main-d350ca3-20261201`. Tên change set và trạng thái CloudFormation không tự xác minh mã băm của gói đang chạy. **Kiểm chứng:** minh chứng E2E ngày 30/11/2026 có trước lần cập nhật này; tài khoản nhân sự tải CV gặp lỗi xác thực, nên chưa thể kết luận commit mới đã qua E2E. Không tuyên bố hạng mục chưa đo là đã hoàn thành.
 
+**Phân công nhóm (`HauTrungThanh/Match-JD-CV`):**
+
+| Thành viên | Vai trò | Nhánh | Phạm vi phụ trách |
+|---|---|---|---|
+| Hấu Trung Thành | Thiết kế giao diện | `feat/ui-design` | Luồng người dùng, UI/UX, design system, responsive/accessibility và kiểm tra giao diện. |
+| Cao Thái Khang | Quản lý dữ liệu | `feat/auth-profile-docs` | Mô hình dữ liệu, API và quyền truy cập dữ liệu, hồ sơ/CV/đơn ứng tuyển, lưu trữ và tính nhất quán. |
+| Đỗ Anh Kiệt | Kiến trúc hệ thống | `feat/worker-matching-comm` | Kiến trúc ứng dụng/AWS, sơ đồ (D01–D05), SAM/CloudFormation (IaC), IAM, CI/package, triển khai, giám sát (CloudWatch/Budgets) và rollback. |
+
 ### 5. Tiến độ và các mốc
 
 | Giai đoạn | Thời gian | Nội dung |
